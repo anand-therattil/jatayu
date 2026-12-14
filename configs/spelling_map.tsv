@@ -1,0 +1,6 @@
+# variant<TAB>canonical   (applied word by word, after lowercasing)
+# Edit this file for your domain. Lines starting with # are ignored.
+aadhar	aadhaar
+adhaar	aadhaar
+adhar	aadhaar
+aadhaar	aadhaar

@@ -1,0 +1,9 @@
+# Data-prep dependencies (training deps: see scripts/setup_server.sh)
+lhotse>=1.30
+lilcom
+sentencepiece>=0.1.99
+soundfile
+numpy
+pyyaml
+tqdm
+pytest
